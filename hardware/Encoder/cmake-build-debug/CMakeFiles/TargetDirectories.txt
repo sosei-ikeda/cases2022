@@ -1,0 +1,3 @@
+C:/CLionProjects/CASES/Encoder/cmake-build-debug/CMakeFiles/Encoder.dir
+C:/CLionProjects/CASES/Encoder/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/CLionProjects/CASES/Encoder/cmake-build-debug/CMakeFiles/rebuild_cache.dir

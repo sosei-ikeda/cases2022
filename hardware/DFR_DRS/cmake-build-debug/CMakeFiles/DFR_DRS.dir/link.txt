@@ -1,0 +1,3 @@
+"C:\Program Files\JetBrains\CLion 2022.1.1\bin\cmake\win\bin\cmake.exe" -E rm -f CMakeFiles\DFR_DRS.dir/objects.a
+C:\PROGRA~1\JETBRA~1\CLION2~1.1\bin\mingw\bin\ar.exe qc CMakeFiles\DFR_DRS.dir/objects.a @CMakeFiles\DFR_DRS.dir\objects1.rsp
+C:\PROGRA~1\JETBRA~1\CLION2~1.1\bin\mingw\bin\G__~1.EXE -g -Wl,--whole-archive CMakeFiles\DFR_DRS.dir/objects.a -Wl,--no-whole-archive -o DFR_DRS.exe -Wl,--out-implib,libDFR_DRS.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\DFR_DRS.dir\linklibs.rsp
