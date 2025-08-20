@@ -1,0 +1,1 @@
+S. Ikeda, H. Awano, and T. Sato, ”Hardware-friendly delayed-feedback reservoir for multivariate time-series classification,” IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, vol. 41, no. 11, pp. 3650–3660 (2022).
